@@ -19,7 +19,7 @@ import { createAppKit } from '@reown/appkit/react';
 import { mainnet, base } from '@reown/appkit/networks';
 import { wagmiAdapter, projectId } from '@/config';
 
-// Initialize Supabase client
+
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
 const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
 const supabase = createClient(supabaseUrl, supabaseKey);
