@@ -208,9 +208,9 @@ const WhitelistPage = () => {
                   <div className="w-16 h-16 bg-gradient-to-r from-fuchsia-500/20 to-violet-500/20 rounded-full flex items-center justify-center mb-4">
                     <CheckCircle size={32} className="text-fuchsia-500" />
                   </div>
-                    <h3 className="text-2xl font-bold mb-2">You`&apos;`re on the list!</h3>
+                    <h3 className="text-2xl font-bold mb-2">You&apos;re on the list!</h3>
                   <p className="text-gray-400 text-center mb-6">
-                    Your wallet has been added to the ClaimTools whitelist. We`&apos;`ll notify you when early access is available.
+                    Your wallet has been added to the ClaimTools whitelist. We&apos;ll notify you when early access is available.
                   </p>
                   <a
                     href={`https://www.clanker.world/clanker/0x3F333b7329E5A6BfA505f65f7FB33e08019Ff1aD`}
@@ -249,7 +249,7 @@ const WhitelistPage = () => {
                     <AlertCircle className="h-5 w-5 text-fuchsia-400 mt-0.5 flex-shrink-0" />
                     <div>
                       <p className="text-sm text-gray-300">
-                        We`&apos;`ll use your connected wallet address to grant you access to ClaimTools when it launches.
+                        We&apos;ll use your connected wallet address to grant you access to ClaimTools when it launches.
                       </p>
                     </div>
                   </div>
