@@ -367,6 +367,13 @@ const WhitelistPage = () => {
                 >
                   Share on Twitter
                 </a>
+                <a href="https://warpcast.com/~/compose?text=I%20just%20joined%20the%20%24CLAIM%20whitelist%20to%20get%20early%20access%20to%20%40claimTools%20-%20the%20ultimate%20solution%20for%20Clanker%20rewards%20management!%20Join%20now%20at%20claimtools.xyz"
+                target="_blank"
+                rel="noopener noreferrer"
+                  className="block px-4 py-3 rounded text-center border border-white/20 text-white hover:bg-white/5 transition-colors"
+>
+                Share on Warpcast
+              </a>
               </div>
             </div>
           </div>
