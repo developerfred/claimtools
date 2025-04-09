@@ -20,7 +20,7 @@ export async function GET(
         const response = await fetch(
             `https://www.clanker.world/api/tokens/fetch-deployed-by-address?address=${address}`,
             {
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 'Content-Type': 'application/json', 'Origin': 'https://www.clanker.world' },                
                 cache: 'no-store',
             }
         );
