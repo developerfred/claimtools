@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { headers } from "next/headers";
 import ContextProvider from '@/context'
+import { Analytics } from "@vercel/analytics/react"
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -28,6 +29,7 @@ export default async function RootLayout({
       </head>
       <body className={inter.className}>
         <ContextProvider cookies={cookies}>{children}</ContextProvider>
+        <Analytics />
       </body>
     </html>
   )
